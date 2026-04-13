@@ -1,5 +1,5 @@
 # Create your own books on demand !
 
-Use your favorite LLM to generate a book on demand about any topic.
-Its so much fun ! 
-Just install the given conda environment and start building using Geminis API  ! (API Key not provided) 
+Use Gemini to generate a 100+ page book about any topic  in .epub and PDF format. 
+It'sfun ! 
+Just install the given conda environment and start building  in the Jupyter Notebook using Geminis API  ! (API Key not provided) 
