@@ -1,6 +1,6 @@
 # AI Book Generator
 
-Generate 100+ page books on any topic using a LangGraph agentic pipeline powered by Google Gemini (or Anthropic Claude). The output is a ready-to-publish `.epub` file, complete with a generated cover image.
+Generate 100+ page books on any topic using a LangGraph agentic pipeline powered by Google Gemini (or Anthropic Claude or Deepseek). The output is a ready-to-publish `.epub` file, complete with a generated cover image.
 
 ## How it works
 
@@ -51,6 +51,7 @@ Run the cells in order. When prompted, enter the book topic, author name, and ta
 |---|---|---|---|
 | Gemini 2.5 Flash | ~$1 | Fast | Recommended default |
 | Claude Sonnet | ~$4+ | Slow | Higher quality prose on some topics |
+| Deepseek | < $0.20 | Fast | Relatively high quality, but added almost one year later |
 
 Generating a full book takes **30+ minutes**. API calls can occasionally fail; the notebook includes retry logic, but you may need to rerun cells.
 
