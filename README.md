@@ -20,15 +20,16 @@ Books can also be generated using Claude Sonnet by toggling `USE_CLAUDE = True` 
 Install and activate the conda environment:
 
 ```bash
-conda env create -f environment.yml
-conda activate <env-name>
+conda env create -f environment.yaml
+conda activate romantic-quest
 ```
 
 Export your API keys before launching the notebook:
 
 ```bash
 export GEMINI_API_KEY=your_key_here
-export ANTHROPIC_API_KEY=your_key_here   # only needed if using Claude
+export ANTHROPIC_API_KEY=your_key_here # only needed if using Claude
+export DEEP_SEEK_API_KEY=your_key_here
 ```
 
 Then open the notebook:
